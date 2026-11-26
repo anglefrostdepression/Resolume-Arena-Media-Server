@@ -1,0 +1,23 @@
+{
+  "repo": "resolume-arena-media-server",
+  "product": "Resolume Arena Media Server",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "resolume-arena-media-server",
+    "resolume-arena",
+    "resolume-arena-server",
+    "how-to-install-resolume-arena",
+    "how-to-setup-resolume-arena",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "resolume-media"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Resolume Arena Media Server"
+}
